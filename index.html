@@ -1,6 +1,11 @@
+<!DOCTYPE html>
+<!-- saved from url=(0045)file:///C:/Users/songh/Downloads/index_1.html -->
+<html lang="ko"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VitaFamily — 가족 건강 앱</title>
+<link href="./VitaFamily — 가족 건강 앱_files/css2" rel="stylesheet">
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Gmarket+Sans:wght@300;500;700&display=swap');
   *{box-sizing:border-box;margin:0;padding:0}
   :root{
     --g1:#2D5016;--g2:#4A7C2F;--g3:#6FAD43;--g4:#A8D878;--g5:#D4F0A8;
@@ -9,9 +14,9 @@
     --shadow:0 2px 12px rgba(45,80,22,0.08);
   }
   body{font-family:'Noto Sans KR',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden}
-  
+
   .app-wrap{max-width:420px;margin:0 auto;background:var(--bg);min-height:100vh;position:relative;padding-bottom:80px}
-  
+
   .top-bar{background:linear-gradient(135deg,#2D5016 0%,#4A7C2F 100%);padding:20px 20px 28px;color:#fff;position:relative;overflow:hidden}
   .top-bar::after{content:'';position:absolute;right:-30px;top:-30px;width:160px;height:160px;border-radius:50%;background:rgba(255,255,255,0.06)}
   .top-title{font-family:'Gmarket Sans',sans-serif;font-size:22px;font-weight:700;letter-spacing:-0.5px}
@@ -25,118 +30,113 @@
   .dot-mom{background:#F48C06}
   .hp-chip{position:absolute;right:20px;top:22px;background:rgba(255,255,255,0.18);border-radius:20px;padding:6px 14px;font-size:13px;display:flex;align-items:center;gap:6px;cursor:pointer}
   .hp-chip .pt{font-weight:700;font-size:15px}
-  
+
   .tab-nav{display:flex;background:#fff;border-bottom:1px solid rgba(45,80,22,0.08);position:sticky;top:0;z-index:100}
-  .tn{flex:1;padding:10px 4px;text-align:center;font-size:10px;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent;transition:all 0.2s;display:flex;flex-direction:column;align-items:center;gap:2px}
-  .tn.active{color:var(--g2);border-bottom-color:var(--g3)}
+  .tn{flex:1;padding:10px 4px;text-align:center;font-size:10px;color:#8BA070;cursor:pointer;border-bottom:2px solid transparent;transition:all 0.2s;display:flex;flex-direction:column;align-items:center;gap:2px}
+  .tn.active{color:#4A7C2F;border-bottom-color:#6FAD43}
   .tn svg{width:20px;height:20px}
-  
+
   .content{padding:16px}
-  
-  .section-label{font-size:11px;font-weight:500;color:var(--muted);letter-spacing:1px;text-transform:uppercase;margin-bottom:10px}
-  
-  .card{background:var(--card);border-radius:16px;padding:16px;margin-bottom:12px;box-shadow:var(--shadow);border:0.5px solid rgba(45,80,22,0.06)}
+
+  .section-label{font-size:11px;font-weight:500;color:#8BA070;letter-spacing:1px;text-transform:uppercase;margin-bottom:10px}
+
+  .card{background:#fff;border-radius:16px;padding:16px;margin-bottom:12px;box-shadow:var(--shadow);border:0.5px solid rgba(45,80,22,0.06)}
   .card-sm{padding:12px}
-  
+
   .news-card{position:relative;overflow:hidden}
   .nc-tag{display:inline-flex;align-items:center;gap:4px;padding:3px 10px;border-radius:20px;font-size:11px;font-weight:500;margin-bottom:8px}
   .tag-paper{background:#EAF3DE;color:#3B6D11}
   .tag-news{background:#E6F1FB;color:#185FA5}
   .tag-debunk{background:#FAEEDA;color:#854F0B}
   .nc-title{font-size:15px;font-weight:500;line-height:1.4;margin-bottom:6px}
-  .nc-body{font-size:13px;color:var(--sub);line-height:1.6}
-  .nc-src{font-size:11px;color:var(--muted);margin-top:8px;display:flex;align-items:center;gap:4px}
+  .nc-body{font-size:13px;color:#5A7A40;line-height:1.6}
+  .nc-src{font-size:11px;color:#8BA070;margin-top:8px;display:flex;align-items:center;gap:4px}
   .nc-rel{display:flex;align-items:center;gap:4px;margin-top:10px}
   .rel-chip{padding:3px 10px;border-radius:20px;font-size:11px;background:#D4F0A8;color:#2D5016;cursor:pointer}
-  
+
   .ai-input-bar{display:flex;gap:8px;margin-bottom:16px}
-  .ai-input-bar input{flex:1;border:1px solid rgba(45,80,22,0.15);border-radius:12px;padding:10px 14px;font-size:14px;font-family:'Noto Sans KR',sans-serif;outline:none;background:#fff;color:var(--text)}
-  .ai-input-bar input:focus{border-color:var(--g3)}
+  .ai-input-bar input{flex:1;border:1px solid rgba(45,80,22,0.15);border-radius:12px;padding:10px 14px;font-size:14px;font-family:'Noto Sans KR',sans-serif;outline:none;background:#fff;color:#1A2F0A}
+  .ai-input-bar input:focus{border-color:#6FAD43}
   .ai-btn{background:linear-gradient(135deg,#4A7C2F,#6FAD43);color:#fff;border:none;border-radius:12px;padding:10px 16px;font-size:13px;font-family:'Noto Sans KR',sans-serif;cursor:pointer;white-space:nowrap;font-weight:500}
-  
-  .diag-body-map{display:flex;justify-content:center;margin:12px 0}
+
   .body-svg rect,.body-svg circle,.body-svg ellipse{cursor:pointer;transition:fill 0.2s}
-  
+
   .symptom-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
-  .sym-btn{border:1px solid rgba(45,80,22,0.2);border-radius:12px;padding:10px;font-size:13px;font-family:'Noto Sans KR',sans-serif;background:#fff;color:var(--text);cursor:pointer;text-align:left;transition:all 0.15s}
+  .sym-btn{border:1px solid rgba(45,80,22,0.2);border-radius:12px;padding:10px;font-size:13px;font-family:'Noto Sans KR',sans-serif;background:#fff;color:#1A2F0A;cursor:pointer;text-align:left;transition:all 0.15s}
   .sym-btn.sel{background:#D4F0A8;border-color:#6FAD43;color:#2D5016;font-weight:500}
-  
+
   .score-bar-wrap{margin:8px 0}
-  .score-label{display:flex;justify-content:space-between;font-size:12px;color:var(--sub);margin-bottom:4px}
+  .score-label{display:flex;justify-content:space-between;font-size:12px;color:#5A7A40;margin-bottom:4px}
   .score-bar{height:8px;background:#EAF3DE;border-radius:8px;overflow:hidden}
   .score-fill{height:100%;border-radius:8px;transition:width 1s}
   .fill-good{background:linear-gradient(90deg,#6FAD43,#A8D878)}
   .fill-warn{background:linear-gradient(90deg,#FAA307,#F48C06)}
   .fill-bad{background:linear-gradient(90deg,#E85D04,#E03E3E)}
-  
+
   .fridge-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
   .ftag{display:flex;align-items:center;gap:4px;padding:4px 12px;border-radius:20px;background:#EAF3DE;color:#2D5016;font-size:13px}
-  .ftag .del{cursor:pointer;color:var(--muted);font-size:14px;margin-left:2px}
-  
+  .ftag .del{cursor:pointer;color:#8BA070;font-size:14px;margin-left:2px}
+
   .recipe-card{border:0.5px solid rgba(45,80,22,0.1);border-radius:14px;padding:14px;margin-bottom:10px;background:#fff}
   .rc-head{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:6px}
   .rc-name{font-size:15px;font-weight:500}
   .rc-diff{font-size:11px;padding:2px 8px;border-radius:20px}
   .diff-easy{background:#D4F0A8;color:#2D5016}
   .diff-mid{background:#FAEEDA;color:#854F0B}
-  .rc-ingr{font-size:12px;color:var(--muted);margin-bottom:8px}
+  .rc-ingr{font-size:12px;color:#8BA070;margin-bottom:8px}
   .yt-btn{display:flex;align-items:center;gap:6px;padding:7px 12px;background:#FF0000;color:#fff;border:none;border-radius:10px;font-size:12px;cursor:pointer;font-family:'Noto Sans KR',sans-serif}
-  
+
   .ex-card{display:flex;gap:12px;align-items:flex-start}
   .ex-icon{width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
   .ex-info h3{font-size:15px;font-weight:500;margin-bottom:3px}
-  .ex-info p{font-size:12px;color:var(--sub)}
+  .ex-info p{font-size:12px;color:#5A7A40}
   .ex-meta{display:flex;gap:6px;margin-top:6px}
   .ex-chip{font-size:11px;padding:2px 8px;border-radius:20px}
-  
-  .point-top{text-align:center;padding:16px 0}
-  .point-num{font-family:'Gmarket Sans',sans-serif;font-size:48px;font-weight:700;color:var(--g2);line-height:1}
-  .point-sub{font-size:13px;color:var(--muted);margin-top:4px}
+
+  .point-num{font-family:'Gmarket Sans',sans-serif;font-size:48px;font-weight:700;color:#4A7C2F;line-height:1}
+  .point-sub{font-size:13px;color:#8BA070;margin-top:4px}
   .rank-row{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:0.5px solid rgba(45,80,22,0.07)}
-  .rank-num{font-size:18px;font-weight:700;width:24px;color:var(--muted)}
+  .rank-num{font-size:18px;font-weight:700;width:24px;color:#8BA070}
   .rank-num.gold{color:#FAA307}
   .rank-avatar{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700}
   .rank-name{flex:1;font-size:14px;font-weight:500}
-  .rank-pts{font-size:15px;font-weight:700;color:var(--g2)}
+  .rank-pts{font-size:15px;font-weight:700;color:#4A7C2F}
   .badge-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:10px}
   .badge-item{text-align:center}
   .badge-ico{width:48px;height:48px;border-radius:14px;margin:0 auto 4px;display:flex;align-items:center;justify-content:center;font-size:22px}
   .badge-ico.locked{filter:grayscale(1);opacity:0.4}
-  .badge-name{font-size:10px;color:var(--muted)}
+  .badge-name{font-size:10px;color:#8BA070}
   .share-btn{width:100%;padding:13px;background:linear-gradient(135deg,#2D5016,#6FAD43);color:#fff;border:none;border-radius:14px;font-size:15px;font-weight:500;font-family:'Noto Sans KR',sans-serif;cursor:pointer;margin-top:8px}
-  
+
   .loading-dots{display:inline-flex;gap:4px;align-items:center}
-  .loading-dots span{width:6px;height:6px;border-radius:50%;background:var(--g3);animation:bounce 1.2s infinite}
+  .loading-dots span{width:6px;height:6px;border-radius:50%;background:#6FAD43;animation:bounce 1.2s infinite}
   .loading-dots span:nth-child(2){animation-delay:0.2s}
   .loading-dots span:nth-child(3){animation-delay:0.4s}
   @keyframes bounce{0%,80%,100%{transform:scale(0.6);opacity:0.5}40%{transform:scale(1);opacity:1}}
-  
-  .ai-result{background:#F5F9F0;border-radius:12px;padding:14px;font-size:13px;line-height:1.7;color:var(--text);margin-top:10px;border:0.5px solid rgba(45,80,22,0.12);white-space:pre-wrap}
-  
-  .prog-ring{display:inline-flex;align-items:center;justify-content:center;position:relative}
-  .prog-ring svg{transform:rotate(-90deg)}
-  .prog-ring .val{position:absolute;font-family:'Gmarket Sans',sans-serif;font-weight:700;font-size:18px;color:var(--g2)}
-  
+
+  .ai-result{background:#F5F9F0;border-radius:12px;padding:14px;font-size:13px;line-height:1.7;color:#1A2F0A;margin-top:10px;border:0.5px solid rgba(45,80,22,0.12);white-space:pre-wrap}
+
   .weekly-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:8px}
-  .wday{text-align:center;font-size:10px;color:var(--muted);padding:2px 0}
+  .wday{text-align:center;font-size:10px;color:#8BA070;padding:2px 0}
   .wdot{width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:500;margin:0 auto}
-  .wdot.done{background:var(--g3);color:#fff}
-  .wdot.today{background:var(--g2);color:#fff;box-shadow:0 0 0 3px rgba(74,124,47,0.25)}
-  .wdot.rest{background:#EAF3DE;color:var(--muted)}
-  .wdot.skip{background:#f0f0f0;color:#ccc}
+  .wdot.done{background:#6FAD43;color:#fff}
+  .wdot.today{background:#4A7C2F;color:#fff;box-shadow:0 0 0 3px rgba(74,124,47,0.25)}
+  .wdot.rest{background:#EAF3DE;color:#8BA070}
 </style>
+</head>
+<body>
 
 <div class="app-wrap">
   <div class="top-bar">
     <div class="top-title">💚 VitaFamily</div>
     <div class="top-sub">오늘도 건강한 하루 시작해요</div>
     <div class="family-badges">
-      <div class="fb active" onclick="selectMember('me')"><span class="dot-me"></span> 나</div>
-      <div class="fb" onclick="selectMember('dad')"><span class="dot-dad"></span> 아버지 (67세)</div>
-      <div class="fb" onclick="selectMember('mom')"><span class="dot-mom"></span> 어머니 (70세)</div>
+      <div class="fb active" onclick="selectMember(&#39;me&#39;)"><span class="dot-me"></span> 나</div>
+      <div class="fb" onclick="selectMember(&#39;dad&#39;)"><span class="dot-dad"></span> 아버지 (67세)</div>
+      <div class="fb" onclick="selectMember(&#39;mom&#39;)"><span class="dot-mom"></span> 어머니 (70세)</div>
     </div>
     <div class="hp-chip" onclick="goTab(4)">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
       <span class="pt" id="total-pts">1,240</span>
       <span style="font-size:11px;opacity:0.8">pt</span>
     </div>
@@ -144,33 +144,93 @@
 
   <div class="tab-nav">
     <div class="tn active" id="t0" onclick="goTab(0)">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19h16M4 5h16M8 12h8"/></svg>브리핑
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19h16M4 5h16M8 12h8"></path></svg>브리핑
     </div>
     <div class="tn" id="t1" onclick="goTab(1)">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>자가진단
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>자가진단
     </div>
     <div class="tn" id="t2" onclick="goTab(2)">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/><rect x="1" y="3" width="22" height="18" rx="3"/></svg>식단
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"></path><rect x="1" y="3" width="22" height="18" rx="3"></rect></svg>식단
     </div>
     <div class="tn" id="t3" onclick="goTab(3)">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>운동
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 3"></path></svg>운동
     </div>
     <div class="tn" id="t4" onclick="goTab(4)">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>포인트
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>포인트
     </div>
   </div>
 
-  <div id="tab-content" class="content"></div>
+  <div id="tab-content" class="content">
+  <div class="section-label">🌅 오늘의 헬스 브리핑</div>
+  <div class="ai-input-bar">
+    <input id="brief-q" placeholder="궁금한 건강 정보 물어보기...">
+    <button class="ai-btn" onclick="askBrief()">AI 검색 ↗</button>
+  </div>
+  <div id="brief-ai-result"></div>
+
+  <div class="section-label" style="margin-top:4px">📰 오늘의 주요 정보</div>
+  <div class="card news-card">
+    <div class="nc-tag tag-paper">🔬 최신 논문</div>
+    <div class="nc-title">60대 이상, 마그네슘 섭취가 인지 기능 저하를 41% 억제</div>
+    <div class="nc-body">영국 UCL 연구팀이 6,000명 대상 6년 추적 연구에서 하루 마그네슘 550mg 섭취 그룹의 뇌 부피가 유의미하게 더 컸습니다.</div>
+    <div class="nc-rel">
+      <span class="rel-chip">마그네슘 많은 음식?</span>
+      <span class="rel-chip">복용량 알기</span>
+    </div>
+    <div class="nc-src">
+      <span>📄 European Journal of Nutrition · 2024</span>
+      <span style="margin-left:auto;color:#6FAD43;font-weight:500">신뢰도 ●●●●○</span>
+    </div>
+  </div>
+
+  <div class="card news-card">
+    <div class="nc-tag tag-debunk">⚡ 오해 타파</div>
+    <div class="nc-title">혈압약, 아침에 먹어야 한다는 건 반은 맞고 반은 틀림</div>
+    <div class="nc-body">최신 메타분석(HYGIA 연구)에서 혈압약을 저녁에 복용 시 오히려 심혈관 위험이 45% 낮아지는 것으로 나타났습니다. 담당의와 상담 필수.</div>
+    <div class="nc-rel"><span class="rel-chip">자세히 보기</span></div>
+    <div class="nc-src">📄 European Heart Journal · 2019</div>
+  </div>
+
+  <div class="card news-card">
+    <div class="nc-tag tag-news">📢 건강 뉴스</div>
+    <div class="nc-title">이번 주 식탁에 올려야 할 슈퍼푸드: 아욱 &amp; 여주</div>
+    <div class="nc-body">봄철 제철 채소인 아욱은 칼슘이 시금치의 2배, 여주는 혈당 조절에 도움. 특히 60~70대 중장년층에게 권장됩니다.</div>
+    <div class="nc-src">📺 KBS 건강라이프 · 오늘</div>
+  </div>
+
+  <div class="section-label">💊 이번 주 주목 성분</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+    
+    <div class="card card-sm" style="text-align:center;cursor:pointer">
+      <div style="font-size:22px;margin-bottom:4px">✨</div>
+      <div style="font-size:14px;font-weight:500">코엔자임Q10</div>
+      <div style="font-size:11px;color:#8BA070;margin-top:2px">심장·에너지</div>
+    </div>
+    <div class="card card-sm" style="text-align:center;cursor:pointer">
+      <div style="font-size:22px;margin-bottom:4px">👁</div>
+      <div style="font-size:14px;font-weight:500">루테인</div>
+      <div style="font-size:11px;color:#8BA070;margin-top:2px">눈 건강</div>
+    </div>
+    <div class="card card-sm" style="text-align:center;cursor:pointer">
+      <div style="font-size:22px;margin-bottom:4px">🛡</div>
+      <div style="font-size:14px;font-weight:500">아연</div>
+      <div style="font-size:11px;color:#8BA070;margin-top:2px">면역 강화</div>
+    </div>
+    <div class="card card-sm" style="text-align:center;cursor:pointer">
+      <div style="font-size:22px;margin-bottom:4px">🐟</div>
+      <div style="font-size:14px;font-weight:500">오메가3</div>
+      <div style="font-size:11px;color:#8BA070;margin-top:2px">뇌·혈관</div>
+    </div>
+  </div>
+  </div>
 </div>
 
 <script>
-const TABS = ['brief','diag','diet','exercise','points'];
 let curTab = 0;
 let member = 'me';
 let diagStep = 0;
 let diagSels = [];
 let fridgeItems = ['계란','두부','브로콜리','당근','된장','마늘'];
-let aiLoading = false;
 
 const memberData = {
   me:{name:'나',age:null,pts:520},
@@ -213,7 +273,6 @@ function renderBrief(){
   <div id="brief-ai-result"></div>
 
   <div class="section-label" style="margin-top:4px">📰 오늘의 주요 정보</div>
-
   <div class="card news-card">
     <div class="nc-tag tag-paper">🔬 최신 논문</div>
     <div class="nc-title">60대 이상, 마그네슘 섭취가 인지 기능 저하를 41% 억제</div>
@@ -232,9 +291,7 @@ function renderBrief(){
     <div class="nc-tag tag-debunk">⚡ 오해 타파</div>
     <div class="nc-title">혈압약, 아침에 먹어야 한다는 건 반은 맞고 반은 틀림</div>
     <div class="nc-body">최신 메타분석(HYGIA 연구)에서 혈압약을 저녁에 복용 시 오히려 심혈관 위험이 45% 낮아지는 것으로 나타났습니다. 담당의와 상담 필수.</div>
-    <div class="nc-rel">
-      <span class="rel-chip">자세히 보기</span>
-    </div>
+    <div class="nc-rel"><span class="rel-chip">자세히 보기</span></div>
     <div class="nc-src">📄 European Heart Journal · 2019</div>
   </div>
 
@@ -251,65 +308,50 @@ function renderBrief(){
     <div class="card card-sm" style="text-align:center;cursor:pointer">
       <div style="font-size:22px;margin-bottom:4px">${['✨','👁','🛡','🐟'][i]}</div>
       <div style="font-size:14px;font-weight:500">${s}</div>
-      <div style="font-size:11px;color:var(--muted);margin-top:2px">${['심장·에너지','눈 건강','면역 강화','뇌·혈관'][i]}</div>
+      <div style="font-size:11px;color:#8BA070;margin-top:2px">${['심장·에너지','눈 건강','면역 강화','뇌·혈관'][i]}</div>
     </div>`).join('')}
   </div>
   `;
 }
 
 function renderDiag(){
-  const steps = [
-    {title:'오늘 어디가 불편하신가요?', type:'body'},
-    {title:'증상을 선택해주세요', type:'symptoms'},
-    {title:'결과 확인', type:'result'}
-  ];
-  const step = diagStep;
-  
-  if(step===0) return `
+  if(diagStep===0) return `
   <div class="section-label">🩺 스마트 자가진단</div>
   <div class="card" style="text-align:center">
     <div style="font-size:15px;font-weight:500;margin-bottom:4px">불편한 부위를 터치하세요</div>
-    <div style="font-size:12px;color:var(--muted);margin-bottom:12px">의학 검증 SOAP 방법론 기반</div>
+    <div style="font-size:12px;color:#8BA070;margin-bottom:12px">의학 검증 SOAP 방법론 기반</div>
     <svg class="body-svg" viewBox="0 0 120 220" width="120" style="display:block;margin:0 auto">
-      <!-- head -->
-      <ellipse id="bp-head" cx="60" cy="20" rx="18" ry="20" fill="#D4F0A8" stroke="#6FAD43" stroke-width="1.5" onclick="selectBodyPart('머리/두통')"/>
-      <!-- neck -->
-      <rect id="bp-neck" x="52" y="38" width="16" height="14" rx="4" fill="#D4F0A8" stroke="#6FAD43" stroke-width="1.5" onclick="selectBodyPart('목/어깨')"/>
-      <!-- chest -->
-      <ellipse id="bp-chest" cx="60" cy="80" rx="26" ry="28" fill="#D4F0A8" stroke="#6FAD43" stroke-width="1.5" onclick="selectBodyPart('가슴/호흡')"/>
-      <!-- arms -->
-      <rect id="bp-larm" x="18" y="56" width="14" height="44" rx="7" fill="#D4F0A8" stroke="#6FAD43" stroke-width="1.5" onclick="selectBodyPart('팔/손목')"/>
-      <rect id="bp-rarm" x="88" y="56" width="14" height="44" rx="7" fill="#D4F0A8" stroke="#6FAD43" stroke-width="1.5" onclick="selectBodyPart('팔/손목')"/>
-      <!-- abdomen -->
-      <ellipse id="bp-ab" cx="60" cy="124" rx="24" ry="22" fill="#D4F0A8" stroke="#6FAD43" stroke-width="1.5" onclick="selectBodyPart('복부/소화')"/>
-      <!-- legs -->
-      <rect id="bp-lleg" x="36" y="148" width="16" height="50" rx="7" fill="#D4F0A8" stroke="#6FAD43" stroke-width="1.5" onclick="selectBodyPart('다리/무릎')"/>
-      <rect id="bp-rleg" x="68" y="148" width="16" height="50" rx="7" fill="#D4F0A8" stroke="#6FAD43" stroke-width="1.5" onclick="selectBodyPart('다리/무릎')"/>
-      <!-- feet -->
+      <ellipse cx="60" cy="20" rx="18" ry="20" fill="#D4F0A8" stroke="#6FAD43" stroke-width="1.5" onclick="selectBodyPart('머리/두통')"/>
+      <rect x="52" y="38" width="16" height="14" rx="4" fill="#D4F0A8" stroke="#6FAD43" stroke-width="1.5" onclick="selectBodyPart('목/어깨')"/>
+      <ellipse cx="60" cy="80" rx="26" ry="28" fill="#D4F0A8" stroke="#6FAD43" stroke-width="1.5" onclick="selectBodyPart('가슴/호흡')"/>
+      <rect x="18" y="56" width="14" height="44" rx="7" fill="#D4F0A8" stroke="#6FAD43" stroke-width="1.5" onclick="selectBodyPart('팔/손목')"/>
+      <rect x="88" y="56" width="14" height="44" rx="7" fill="#D4F0A8" stroke="#6FAD43" stroke-width="1.5" onclick="selectBodyPart('팔/손목')"/>
+      <ellipse cx="60" cy="124" rx="24" ry="22" fill="#D4F0A8" stroke="#6FAD43" stroke-width="1.5" onclick="selectBodyPart('복부/소화')"/>
+      <rect x="36" y="148" width="16" height="50" rx="7" fill="#D4F0A8" stroke="#6FAD43" stroke-width="1.5" onclick="selectBodyPart('다리/무릎')"/>
+      <rect x="68" y="148" width="16" height="50" rx="7" fill="#D4F0A8" stroke="#6FAD43" stroke-width="1.5" onclick="selectBodyPart('다리/무릎')"/>
       <ellipse cx="44" cy="205" rx="12" ry="8" fill="#D4F0A8" stroke="#6FAD43" stroke-width="1.5" onclick="selectBodyPart('발/발목')"/>
       <ellipse cx="76" cy="205" rx="12" ry="8" fill="#D4F0A8" stroke="#6FAD43" stroke-width="1.5" onclick="selectBodyPart('발/발목')"/>
     </svg>
-    <div style="margin-top:12px;font-size:12px;color:var(--muted)">또는 직접 선택</div>
+    <div style="margin-top:12px;font-size:12px;color:#8BA070">또는 직접 선택</div>
     <div class="symptom-grid" style="margin-top:8px">
       ${['머리/두통','눈/시력','목/어깨','가슴/호흡','복부/소화','관절/무릎','피부','전신피로'].map(s=>`
       <button class="sym-btn" onclick="selectBodyPart('${s}')">${s}</button>`).join('')}
     </div>
   </div>
-
   <div class="card card-sm">
     <div style="font-size:13px;font-weight:500;margin-bottom:8px">📊 PHQ-2 간이 기분 체크</div>
-    <div style="font-size:12px;color:var(--sub);margin-bottom:10px">최근 2주간 다음 증상이 있었나요?</div>
-    ${['기분이 가라앉거나 우울하다','평소 좋아하던 일에 흥미가 없다'].map((q,i)=>`
+    <div style="font-size:12px;color:#5A7A40;margin-bottom:10px">최근 2주간 다음 증상이 있었나요?</div>
+    ${['기분이 가라앉거나 우울하다','평소 좋아하던 일에 흥미가 없다'].map((q)=>`
     <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
       <div style="font-size:12px;flex:1;padding-right:8px">${q}</div>
       <div style="display:flex;gap:4px">
-        ${['없음','며칠','절반','거의매일'].map((l,j)=>`<button onclick="this.parentNode.querySelectorAll('button').forEach(b=>b.style.background='#fff');this.style.background='#D4F0A8'" style="padding:3px 6px;border:0.5px solid rgba(45,80,22,0.2);border-radius:8px;font-size:10px;cursor:pointer;background:#fff;transition:background 0.15s">${l}</button>`).join('')}
+        ${['없음','며칠','절반','거의매일'].map(l=>`<button onclick="this.parentNode.querySelectorAll('button').forEach(b=>b.style.background='#fff');this.style.background='#D4F0A8'" style="padding:3px 6px;border:0.5px solid rgba(45,80,22,0.2);border-radius:8px;font-size:10px;cursor:pointer;background:#fff">${l}</button>`).join('')}
       </div>
     </div>`).join('')}
   </div>
   `;
-  
-  if(step===1){
+
+  if(diagStep===1){
     const area = window._diagArea || '복부/소화';
     const sympMap = {
       '머리/두통':['두통','어지럼증','두근거림','이명','집중력 저하'],
@@ -338,13 +380,13 @@ function renderDiag(){
     </div>
     `;
   }
-  
-  if(step===2) return `
+
+  if(diagStep===2) return `
   <div class="section-label">🩺 자가진단 결과</div>
   <div class="card" style="text-align:center">
     <div style="font-size:28px;margin-bottom:6px">🟡</div>
     <div style="font-size:17px;font-weight:700;color:#854F0B">관찰 권장</div>
-    <div style="font-size:13px;color:var(--sub);margin-top:6px;line-height:1.6">선택하신 증상들은 즉각적인 응급 상황은 아니지만,<br>2주 이상 지속된다면 전문의 상담을 권장합니다.</div>
+    <div style="font-size:13px;color:#5A7A40;margin-top:6px;line-height:1.6">선택하신 증상들은 즉각적인 응급 상황은 아니지만,<br>2주 이상 지속된다면 전문의 상담을 권장합니다.</div>
   </div>
   <div class="section-label">📊 건강 지표 분석</div>
   <div class="card">
@@ -356,12 +398,10 @@ function renderDiag(){
   </div>
   <div class="card" style="background:#FFF8F0">
     <div style="font-size:13px;font-weight:500;margin-bottom:6px;color:#854F0B">⚠️ AI 추천 행동</div>
-    <div style="font-size:13px;color:var(--text);line-height:1.7">· 소화불량: 식후 30분 가벼운 산책 권장<br>· 수면 개선: 취침 1시간 전 스마트폰 줄이기<br>· 다음 정기 검진: 건강보험공단 국가검진 신청</div>
+    <div style="font-size:13px;line-height:1.7">· 소화불량: 식후 30분 가벼운 산책 권장<br>· 수면 개선: 취침 1시간 전 스마트폰 줄이기<br>· 다음 정기 검진: 건강보험공단 국가검진 신청</div>
   </div>
   <button onclick="diagStep=0;diagSels=[];renderTab(1)" style="width:100%;padding:12px;background:#EAF3DE;color:#2D5016;border:none;border-radius:12px;font-size:14px;font-family:'Noto Sans KR',sans-serif;cursor:pointer;margin-top:4px">다시 진단하기</button>
   `;
-  
-  return renderDiag();
 }
 
 function renderDiet(){
@@ -376,13 +416,11 @@ function renderDiet(){
       <button class="ai-btn" onclick="addIngr()">추가</button>
     </div>
   </div>
-  
   <div class="ai-input-bar">
     <input id="diet-q" placeholder="식단 요청 (예: 혈압에 좋은 점심)" />
     <button class="ai-btn" onclick="askDiet()">AI 추천 ↗</button>
   </div>
   <div id="diet-ai-result"></div>
-  
   <div class="section-label">👨‍🍳 추천 레시피</div>
   ${[
     {n:'된장국 두부 브로콜리',ingr:'된장·두부·브로콜리·마늘',diff:'easy',yt:'된장국 레시피',cal:'~180kcal',tag:'고단백·저칼로리'},
@@ -411,25 +449,22 @@ function renderExercise(){
   const isElder = age >= 60;
   return `
   <div class="section-label">🏃 ${isElder?'시니어 맞춤':'맞춤'} 운동 추천</div>
-  
   <div class="card" style="padding:14px">
     <div style="font-size:13px;font-weight:500;margin-bottom:10px">이번 주 운동 현황</div>
     <div class="weekly-grid">
-      ${['일','월','화','수','목','금','토'].map((d,i)=>`<div class="wday">${d}</div>`).join('')}
-      ${[1,1,1,0,2,0,0].map((s,i)=>`<div class="wdot ${s===1?'done':s===2?'today':'rest'}">${s===1?'✓':s===2?'오늘':'쉬기'}</div>`).join('')}
+      ${['일','월','화','수','목','금','토'].map(d=>`<div class="wday">${d}</div>`).join('')}
+      ${[1,1,1,0,2,0,0].map(s=>`<div class="wdot ${s===1?'done':s===2?'today':'rest'}">${s===1?'✓':s===2?'오늘':'쉬기'}</div>`).join('')}
     </div>
-    <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-top:8px">
+    <div style="display:flex;justify-content:space-between;font-size:12px;color:#8BA070;margin-top:8px">
       <span>이번 주 3/5일 달성</span>
-      <span style="color:var(--g2);font-weight:500">+60pt 획득</span>
+      <span style="color:#4A7C2F;font-weight:500">+60pt 획득</span>
     </div>
   </div>
-
   <div class="ai-input-bar">
     <input id="ex-q" placeholder="예: 무릎이 안 좋아서 할 수 있는 운동" />
     <button class="ai-btn" onclick="askExercise()">AI 추천 ↗</button>
   </div>
   <div id="ex-ai-result"></div>
-  
   <div class="section-label">오늘의 추천 운동</div>
   ${(isElder?[
     {n:'의자 스쿼트',desc:'관절 부담 없는 하체 강화',dur:'10분',level:'초급',color:'#EAF3DE',yt:'시니어 의자 스쿼트'},
@@ -465,53 +500,41 @@ function renderExercise(){
 function renderPoints(){
   return `
   <div class="card" style="text-align:center;background:linear-gradient(135deg,#F5F9F0,#EAF3DE)">
-    <div style="font-size:12px;color:var(--muted);margin-bottom:4px">나의 헬스 포인트</div>
+    <div style="font-size:12px;color:#8BA070;margin-bottom:4px">나의 헬스 포인트</div>
     <div class="point-num">1,240</div>
     <div class="point-sub">이번 달 +340pt 획득 🎉</div>
     <div style="display:flex;justify-content:center;gap:16px;margin-top:12px">
-      ${[['📰','브리핑 읽기','5pt/회'],['🩺','자가진단','20pt/회'],['🥦','식단 기록','10pt/회'],['🏃','운동 완료','20pt/회']].map(([i,n,p])=>`
+      ${[['📰','브리핑 읽기','5pt/회'],['🩺','자가진단','20pt/회'],['🥦','식단 기록','10pt/회'],['🏃','운동 완료','20pt/회']].map(([ic,n,p])=>`
       <div style="text-align:center">
-        <div style="font-size:18px">${i}</div>
-        <div style="font-size:10px;color:var(--sub)">${n}</div>
-        <div style="font-size:10px;font-weight:500;color:var(--g2)">${p}</div>
+        <div style="font-size:18px">${ic}</div>
+        <div style="font-size:10px;color:#5A7A40">${n}</div>
+        <div style="font-size:10px;font-weight:500;color:#4A7C2F">${p}</div>
       </div>`).join('')}
     </div>
   </div>
-
   <div class="section-label">👨‍👩‍👦 가족 랭킹</div>
   <div class="card">
-    ${[['나','나',1240,'#A8D878'],['아버지',null,480,'#FAA307'],['어머니',null,240,'#F48C06']].map(([name,label,pts,c],i)=>`
+    ${[['나',1240,'#A8D878'],['아버지',480,'#FAA307'],['어머니',240,'#F48C06']].map(([name,pts,c],i)=>`
     <div class="rank-row">
-      <div class="rank-num ${i===0?'gold'':''}">${i+1}</div>
+      <div class="rank-num ${i===0?'gold':''}">${i+1}</div>
       <div class="rank-avatar" style="background:${c}20;color:${c}">${name[0]}</div>
       <div class="rank-name">${name}</div>
       <div class="rank-pts">${pts.toLocaleString()}pt</div>
     </div>`).join('')}
   </div>
-
   <div class="section-label">🏅 내 배지</div>
   <div class="card">
     <div class="badge-grid">
-      ${[
-        {i:'🌱',n:'첫걸음',lock:false},
-        {i:'📖',n:'7일연속',lock:false},
-        {i:'🥗',n:'식단왕',lock:false},
-        {i:'💪',n:'운동마니아',lock:true},
-        {i:'🧠',n:'건강박사',lock:true},
-        {i:'👨‍👩‍👦',n:'가족건강',lock:true},
-        {i:'⭐',n:'100일달성',lock:true},
-        {i:'🏆',n:'챔피언',lock:true},
-      ].map(b=>`
+      ${[{i:'🌱',n:'첫걸음',lock:false},{i:'📖',n:'7일연속',lock:false},{i:'🥗',n:'식단왕',lock:false},{i:'💪',n:'운동마니아',lock:true},{i:'🧠',n:'건강박사',lock:true},{i:'👨‍👩‍👦',n:'가족건강',lock:true},{i:'⭐',n:'100일달성',lock:true},{i:'🏆',n:'챔피언',lock:true}].map(b=>`
       <div class="badge-item">
         <div class="badge-ico ${b.lock?'locked':''}">${b.i}</div>
         <div class="badge-name">${b.n}</div>
       </div>`).join('')}
     </div>
   </div>
-
   <div class="section-label">📣 가족과 공유하기</div>
   <div class="card card-sm">
-    <div style="font-size:13px;color:var(--sub);margin-bottom:8px">나의 건강 기록을 카카오톡으로 공유하고 가족을 초대하세요</div>
+    <div style="font-size:13px;color:#5A7A40;margin-bottom:8px">나의 건강 기록을 카카오톡으로 공유하고 가족을 초대하세요</div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
       <button onclick="shareKakao()" style="padding:10px;background:#FAE100;color:#371D1E;border:none;border-radius:12px;font-size:13px;font-family:'Noto Sans KR',sans-serif;cursor:pointer;font-weight:500">💬 카카오 공유</button>
       <button onclick="copyLink()" style="padding:10px;background:#EAF3DE;color:#2D5016;border:none;border-radius:12px;font-size:13px;font-family:'Noto Sans KR',sans-serif;cursor:pointer;font-weight:500">🔗 링크 복사</button>
@@ -542,17 +565,14 @@ window.selectBodyPart = function(area){
   diagStep = 1;
   renderTab(1);
 };
-
 window.toggleSym = function(el, s){
   el.classList.toggle('sel');
   if(el.classList.contains('sel')) diagSels.push(s);
   else diagSels = diagSels.filter(x=>x!==s);
 };
-
 window.openYT = function(q){
   window.open('https://www.youtube.com/results?search_query='+encodeURIComponent(q),'_blank');
 };
-
 window.shareKakao = function(){alert('카카오톡 공유 기능 (SDK 연동 시 활성화됩니다)')};
 window.copyLink = function(){
   navigator.clipboard?.writeText('https://vitafamily.app/join?ref=me').then(()=>alert('링크가 복사되었습니다!'));
@@ -562,7 +582,7 @@ window.inviteFamily = function(){alert('가족 초대 챌린지! 가족이 가�
 async function callAI(prompt, resultId){
   const el = document.getElementById(resultId);
   if(!el) return;
-  el.innerHTML = `<div style="padding:12px;font-size:13px;color:var(--muted)">분석 중 <div class="loading-dots" style="display:inline-flex"><span></span><span></span><span></span></div></div>`;
+  el.innerHTML = `<div style="padding:12px;font-size:13px;color:#8BA070">분석 중 <span class="loading-dots"><span></span><span></span><span></span></span></div>`;
   try{
     const res = await fetch('https://api.anthropic.com/v1/messages',{
       method:'POST',
@@ -586,24 +606,24 @@ window.askBrief = function(){
   const q = document.getElementById('brief-q').value.trim();
   if(!q) return;
   const m = memberData[member];
-  const prompt = `${m.age?m.age+'세 ':''}가족을 위한 건강 정보: ${q}`;
-  callAI(prompt, 'brief-ai-result');
+  callAI(`${m.age?m.age+'세 ':''}가족을 위한 건강 정보: ${q}`, 'brief-ai-result');
 };
-
 window.askDiet = function(){
   const q = document.getElementById('diet-q').value.trim();
   if(!q) return;
-  const items = fridgeItems.join(', ');
-  callAI(`냉장고 재료: ${items}. 요청: ${q}. 이 재료들로 만들 수 있는 건강한 레시피를 추천해주세요.`, 'diet-ai-result');
+  callAI(`냉장고 재료: ${fridgeItems.join(', ')}. 요청: ${q}. 이 재료들로 만들 수 있는 건강한 레시피를 추천해주세요.`, 'diet-ai-result');
 };
-
 window.askExercise = function(){
   const q = document.getElementById('ex-q').value.trim();
   if(!q) return;
   const m = memberData[member];
-  const prompt = `${m.age?m.age+'세':''}을 위한 운동 추천: ${q}`;
-  callAI(prompt, 'ex-ai-result');
+  callAI(`${m.age?m.age+'세':''}을 위한 운동 추천: ${q}`, 'ex-ai-result');
 };
 
-renderTab(0);
+document.addEventListener('DOMContentLoaded', function() {
+  renderTab(0);
+});
 </script>
+
+
+</body></html>
